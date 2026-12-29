@@ -1,7 +1,7 @@
 lib-1980-1989-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 06:46:50
+2026-12-29 05:49:10
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -117,6 +117,14 @@ Wiley. <https://doi.org/10.1002/9780470316559>
 National Research Council. (1982). *An assessment of research-doctorate
 programs in the United States: Social and behavioral sciences*. National
 Academies Press. <https://doi.org/10.17226/9781>
+
+</div>
+
+<div id="ref-Nesselroade-Cattell-1988" class="csl-entry">
+
+Nesselroade, J. R., & Cattell, R. B. (Eds.). (1988). *Handbook of
+multivariate experimental psychology* (2nd ed.). Springer US.
+<https://doi.org/10.1007/978-1-4613-0893-5>
 
 </div>
 
